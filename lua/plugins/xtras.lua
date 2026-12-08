@@ -25,6 +25,23 @@ return {
 	},
 
 	-- {
+	-- 	"nvim-mini/mini.ai",
+	-- 	event = "VeryLazy",
+	-- 	opts = {
+	-- 		mappings = {
+	-- 			around_next = "aa",
+	-- 			inside_next = "ii",
+	-- 		},
+	-- 		n_lines = 500,
+	-- 	},
+	-- },
+
+	{
+		"nvim-mini/mini.surround",
+		event = "VeryLazy",
+	},
+
+	-- {
 	-- 	"christoomey/vim-tmux-navigator",
 	-- 	event = function()
 	-- 		if vim.fn.exists("$TMUX") == 1 then

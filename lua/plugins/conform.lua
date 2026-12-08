@@ -1,0 +1,28 @@
+return {
+	-- "stevearc/conform.nvim",
+	-- event = { "BufWritePre" },
+	-- keys = {
+	-- 	{
+	-- 		"<leader>cf",
+	-- 		function()
+	-- 			require("conform").format({ async = true })
+	-- 		end,
+	-- 		mode = { "n", "x" },
+	-- 		desc = "Format",
+	-- 	},
+	-- },
+	-- opts = {
+	-- 	formatters_by_ft = {
+	-- 		lua = { "stylua" },
+	-- 		javascript = { "oxfmt", "prettier", stop_after_first = true },
+	-- 		bash = { "shfmt" },
+	-- 		python = { "ruff_format" },
+	-- 	},
+	-- 	default_format_opts = {
+	-- 		lsp_format = "fallback",
+	-- 	},
+	-- },
+	-- init = function()
+	-- 	vim.o.formatexpr = "v:lua.require'conform'.formatexpr()"
+	-- end,
+}

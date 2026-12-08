@@ -22,15 +22,10 @@ return {
     })
 
 		vim.diagnostic.config({
-			virtual_text = { prefix = "▪", source = "if_many" },
-			signs = false,
 			severity_sort = true,
-			float = {
-				border = "rounded",
-				source = "if_many",
-				header = "",
-				prefix = "",
-			},
+			signs = false,
+			float = { border = "rounded", source = "if_many" },
+			virtual_text = { prefix = "▪", source = "if_many" },
 
 			jump = {
 				on_jump = function(_, bufnr)
@@ -62,7 +57,7 @@ return {
 
 		require("mason-lspconfig").setup({
 			ensure_installed = vim.list_extend(
-				{ "html", "cssls", "vtsls", "marksman", "bashls", "pyright" },
+				{ "html", "cssls", "vtsls", "bashls", "marksman", "pyright" },
 				vim.tbl_keys(servers)
 			),
 		})

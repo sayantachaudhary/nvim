@@ -28,8 +28,8 @@ return {
       { "<leader>b",  function() Snacks.picker.buffers() end, desc = "Buffers" },
       { "<leader>x",  function() Snacks.bufdelete() end,      desc = "Delete Buffer" },
 
-      { "<leader>c",  group = "code",                         mode = { "n", "x" } },
-      { "<leader>ca", ":lua vim.lsp.buf.code_action()<CR>",   desc = "Code Action" },
+      { "<leader>c",  group = "code", },
+      { "<leader>ca", ":lua vim.lsp.buf.code_action()<CR>",   desc = "Code Action",    mode = { "n", "x" } },
       { "<leader>cr", ":lua vim.lsp.buf.rename()<CR>",        desc = "Rename" },
       { "<leader>cd", ":lua vim.diagnostic.open_float()<CR>", desc = "Line Diagnostic" },
       { "<leader>cl", ":lua vim.diagnostic.setloclist()<CR>", desc = "Location List" },

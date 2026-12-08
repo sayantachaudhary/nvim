@@ -16,10 +16,10 @@ return {
   keys = {
     { "<leader>f",  function() Snacks.picker.files({ cwd = root_dir() }) end,     desc = "Files" },
     { "<leader>F",  function() Snacks.picker.files() end },
-    { "<leader>sg", function() Snacks.picker.grep({ cwd = root_dir() }) end,      desc = "Grep" },
-    { "<leader>sG", function() Snacks.picker.grep() end },
-    { "<leader>sw", function() Snacks.picker.grep_word({ cwd = root_dir() }) end, desc = "Grep Word",        mode = { "n", "x" } },
-    { "<leader>sW", function() Snacks.picker.grep_word() end,                     mode = { "n", "x" } },
+    { "<leader>sg", function() Snacks.picker.grep({ cwd = root_dir() }) end,      desc = "Grep (cwd)" },
+    { "<leader>sG", function() Snacks.picker.grep() end,                          desc = "Grep (root dir)", },
+    { "<leader>sw", function() Snacks.picker.grep_word({ cwd = root_dir() }) end, desc = "Grep Word (cwd)",      mode = { "n", "x" } },
+    { "<leader>sW", function() Snacks.picker.grep_word() end,                     desc = "Grep Word (root dir)", mode = { "n", "x" } },
     { "<leader>ss", function() Snacks.picker.lsp_symbols() end,                   desc = "Symbols" },
     { "<leader>sS", function() Snacks.picker.lsp_workspace_symbols() end,         desc = "Workspace Symbols" },
     { "<C-/>",      function() Snacks.terminal() end,                             desc = "Toggle Terminal" },
@@ -34,7 +34,7 @@ return {
         col = -1,
       },
     },
-    input = { icon = "" },
+    input = { icon = "" },
     lazygit = { configure = false },
     terminal = {
       win = {

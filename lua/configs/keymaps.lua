@@ -44,7 +44,7 @@ map("n", "d", '"_d')
 map("n", "x", '"_x')
 map("v", "p", '"_dP')
 
-map({ "i", "n" }, "<Esc>", "<Cmd>noh<CR><Esc>")
+map("n", "<Esc>", "<Cmd>noh<CR>")
 
 -- stylua: ignore start
 if vim.fn.executable("lazygit") == 1 then

@@ -60,7 +60,7 @@ return {
 					{ "diagnostics", symbols = { error = " ", warn = " ", info = " ", hint = " " } },
 				},
 				lualine_x = {
-					{ "branch", icon = "" },
+					{ "branch", icon = "" },
 					{ "diff", symbols = { added = "⊠ ", modified = "⊡ ", removed = "⊟ " } },
 				},
 				lualine_y = {},

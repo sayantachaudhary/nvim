@@ -14,7 +14,6 @@ return {
 			delete = { text = "_" },
 			topdelete = { text = "‾" },
 		},
-
 		on_attach = function(bufnr)
 			local gs = require("gitsigns")
 
@@ -22,7 +21,7 @@ return {
 				vim.keymap.set(mode, l, r, { buffer = bufnr, desc = desc })
 			end
 
-			map("n", "]h", function()
+			map("n", "]c", function()
 				if vim.wo.diff then
 					vim.cmd.normal({ "]c", bang = true })
 				else
@@ -30,7 +29,7 @@ return {
 				end
 			end, "Next Hunk")
 
-			map("n", "[h", function()
+			map("n", "[c", function()
 				if vim.wo.diff then
 					vim.cmd.normal({ "[c", bang = true })
 				else
@@ -39,8 +38,8 @@ return {
 			end, "Prev Hunk")
 
       -- stylua: ignore start
-      map("n", "]H", function() gs.nav_hunk("last") end, "Last Hunk")
-      map("n", "[H", function() gs.nav_hunk("first") end, "First Hunk")
+      map("n", "]C", function() gs.nav_hunk("last") end, "Last Hunk")
+      map("n", "[C", function() gs.nav_hunk("first") end, "First Hunk")
       map({ "n", "x" }, "<leader>gs", ":Gitsigns stage_hunk<CR>", "Stage Hunk")
       map({ "n", "x" }, "<leader>gr", ":Gitsigns reset_hunk<CR>", "Reset Hunk")
       map("n", "<leader>gS", gs.stage_buffer, "Stage Buffer")
