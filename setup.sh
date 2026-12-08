@@ -11,8 +11,8 @@ if [ -f /etc/debian_version ]; then
 		cd build && cpack -G DEB && sudo dpkg -i nvim-linux64.deb
 	fi
 
+  # go install github.com/jesseduffield/lazygit@latest
 	sudo apt install -y npm fd-find ripgrep imagemagick
-	# go install github.com/jesseduffield/lazygit@latest
 fi
 
 # Requirements

@@ -49,8 +49,8 @@ local function root_dir()
 		ret = pattern and vim.fs.dirname(pattern) or nil
 	end
 
-	-- CWD
 	ret = ret or vim.uv.cwd() or ""
+  -- CWD
 
 	-- Normalize
 	ret = vim.uv.fs_realpath(ret) or ret
